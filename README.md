@@ -26,22 +26,37 @@
 
 ---
 
+<div align="center">
+
+<h3>⌨️ contribuições por aqui</h3>
+
+<img src="assets/commits.svg?v=3" alt="Contribuições do ano, incluindo repositórios privados" />
+
+<sub>conta também os repositórios privados da Itnex, só o número, sem nomes. atualiza sozinho todo dia.</sub>
+
+</div>
+
+---
+
 <table>
 <tr>
 <td width="190" align="center"><img width="170" src="assets/uniforme.png" alt="Tayama de uniforme, de olhos fechados" /></td>
 <td>
 <h3>💼 na Itnex</h3>
-<p>🔐 <b>Padrões de DevSecOps</b>: convenções, templates e CI com Gitleaks, Trivy e Semgrep<br>
+<p><b>DevSecOps e automação</b><br>
+🔐 <b>Padrões de DevSecOps</b>: convenções, templates e CI com Gitleaks, Trivy e Semgrep<br>
 🧱 <b>Repositório-modelo</b> com pipeline, segurança e padrões prontos pra todo projeto nascer certo<br>
-📦 <b>Controle de estoque multidepósito</b>: movimentações, solicitações, aprovação e separação, com acesso por perfil e integração com o ERP Datasul (TOTVS) <sub>· TypeScript, React, PostgreSQL, Docker</sub><br>
-📺 <b>Painel de gestão à vista</b>: painel de TV com as 8 etapas do fluxo do produto e tela de consulta com busca e filtros <sub>· React, Vite, Node.js, PostgreSQL</sub><br>
-📡 <b>IoT com ESP32-S3</b>: dispositivos que falam Bluetooth LE e mandam dados por MQTT pra um backend em Python <sub>· Python, FastAPI, MQTT, BLE</sub><br>
-🌡️ <b>Monitoramento de sensores BLE</b>: temperatura, umidade e bateria no painel web e no Zabbix <sub>· C++, MQTT, SQLite, Docker</sub><br>
 🤖 <b>Tayama da org</b>: assistente que audita os repositórios, mescla Dependabot com CI verde, cobra PR parado e posta um briefing diário <sub>· Python, GitHub Actions</sub><br>
 📈 <b>Painel de CI/CD ao vivo</b>: runs, fila, tempos e estado do runner num app local <sub>· Python, Qt</sub><br>
-🧠 <b>Cérebro do time</b>: projetos, decisões e fichas de tecnologia em Markdown, publicado por PR com varredura de segredos <sub>· Obsidian, Python</sub><br>
+🧠 <b>Cérebro do time</b>: projetos, decisões e fichas de tecnologia em Markdown, publicado por PR com varredura de segredos <sub>· Obsidian, Python</sub></p>
+<p><b>Produtos</b><br>
+📦 <b>Controle de estoque multidepósito</b>: movimentações, solicitações, aprovação e separação, com acesso por perfil e integração com o ERP Datasul (TOTVS) <sub>· TypeScript, React, PostgreSQL, Docker</sub><br>
+📺 <b>Painel de gestão à vista</b>: painel de TV com as 8 etapas do fluxo do produto e tela de consulta com busca e filtros <sub>· React, Vite, Node.js, PostgreSQL</sub><br>
 🧑‍💼 <b>AI Talent Hub</b>: a empresa abre uma vaga, compara agentes de IA e contrata <sub>· React, TypeScript, PostgreSQL</sub><br>
 🧥 <b>Provador virtual com IA</b> num ambiente de testes de estoque</p>
+<p><b>IoT</b><br>
+📡 <b>ESP32-S3</b>: dispositivos que falam Bluetooth LE e mandam dados por MQTT pra um backend em Python <sub>· Python, FastAPI, MQTT, BLE</sub><br>
+🌡️ <b>Monitoramento de sensores BLE</b>: temperatura, umidade e bateria no painel web e no Zabbix <sub>· C++, MQTT, SQLite, Docker</sub></p>
 <p><sub>O código dos projetos de estágio é privado.</sub></p>
 </td>
 </tr>
@@ -55,7 +70,7 @@
 <h3>📜 projetos por aí</h3>
 <p><sub>O código público está no meu GitHub pessoal: <a href="https://github.com/pedrohl45">pedrohl45</a>.</sub></p>
 <p>🛡️ <b><a href="https://github.com/pedrohl45/devsecops-pipeline-template">devsecops-pipeline-template</a></b><br>
-Versão pública do pipeline que montei na Itnex: Gitleaks, Trivy e Semgrep que reprovam o build, imagem escaneada igual à publicada e release por tag sem rebuild. Reescrita do zero, com app de exemplo.</p>
+Versão pública do pipeline que montei na Itnex: segredo vazado, dependência vulnerável ou código inseguro reprovam o build (Gitleaks, Trivy e Semgrep), a imagem escaneada é a mesma que vai pro registry e a release por tag não faz rebuild. Reescrita do zero, com app de exemplo.</p>
 <p>🤖 <b><a href="https://github.com/pedrohl45/tayama-fatec-bot">tayama-fatec-bot</a></b> · <a href="https://pedrohl45-tayama-fatec-bot.vercel.app">site ↗</a><br>
 Gestão acadêmica no Discord: grade por curso e semestre, notas, faltas, média necessária, alerta de frequência em risco, DPs e dispensas. MySQL, painel administrativo e site em SPA. <sub>Python · Discord.py · MySQL · HTML/CSS/JS</sub></p>
 <p>🗓️ <b><a href="https://github.com/pedrohl45/automacao-fatec">automacao-fatec</a></b><br>
@@ -73,15 +88,11 @@ Projeto integrado do 1º semestre: sistema pra analistas de crédito que calcula
 
 ---
 
-<div align="center">
+<h3>🧭 como eu trabalho</h3>
 
-<h3>⌨️ contribuições por aqui</h3>
-
-<img src="assets/commits.svg?v=3" alt="Contribuições do ano, incluindo repositórios privados" />
-
-<sub>conta também os repositórios privados da Itnex, só o número, sem nomes. atualiza sozinho todo dia.</sub>
-
-</div>
+<p>✅ <b>CI verde antes de merge</b>, sempre. Nada vai pra <code>main</code> direto.<br>
+🔎 <b>Um assunto por PR</b>, pequeno e com o porquê explicado em português simples.<br>
+📓 <b>Decisões anotadas</b> num vault de notas, pra eu (e o time) não redescobrir a mesma coisa duas vezes.</p>
 
 ---
 
