@@ -37,6 +37,11 @@
 📺 <b>Painel de gestão à vista</b>: painel de TV com as 8 etapas do fluxo do produto e tela de consulta com busca e filtros <sub>· React, Vite, Node.js, PostgreSQL</sub><br>
 📡 <b>IoT com ESP32-S3</b>: dispositivos que falam Bluetooth LE e mandam dados por MQTT pra um backend em Python <sub>· Python, FastAPI, MQTT, BLE</sub><br>
 🌡️ <b>Monitoramento de sensores BLE</b>: temperatura, umidade e bateria no painel web e no Zabbix <sub>· C++, MQTT, SQLite, Docker</sub><br>
+🏷️ <b>Etiquetas eletrônicas de gôndola</b>: gateway próprio pras etiquetas Minew, sem depender da nuvem do fabricante <sub>· ESP32-S3, MQTT, Python, FastAPI</sub><br>
+🤖 <b>Tayama da org</b>: assistente que audita os repositórios, mescla Dependabot com CI verde, cobra PR parado e posta um briefing diário <sub>· Python, GitHub Actions</sub><br>
+📈 <b>Painel de CI/CD ao vivo</b>: runs, fila, tempos e estado do runner num app local <sub>· Python, Qt</sub><br>
+🧠 <b>Cérebro do time</b>: projetos, decisões e fichas de tecnologia em Markdown, publicado por PR com varredura de segredos <sub>· Obsidian, Python</sub><br>
+🧑‍💼 <b>AI Talent Hub</b>: a empresa abre uma vaga, compara agentes de IA e contrata <sub>· React, TypeScript, PostgreSQL</sub><br>
 🧥 <b>Provador virtual com IA</b> num ambiente de testes de estoque</p>
 <p><sub>O código dos projetos de estágio é privado.</sub></p>
 </td>
@@ -86,6 +91,8 @@ Projeto integrado do 1º semestre: sistema pra analistas de crédito que calcula
 | Tema | Onde eu pratico | |
 |:---|:---|:---|
 | DevSecOps: segurança no CI (Gitleaks, Trivy, Semgrep) | Itnex | <img src="https://img.shields.io/badge/-construindo-f39a2b?style=flat-square&labelColor=130e13" alt="construindo" /> |
+| Automação de org (GitHub Actions, Dependabot, auditoria) | Itnex | <img src="https://img.shields.io/badge/-construindo-f39a2b?style=flat-square&labelColor=130e13" alt="construindo" /> |
+| Agentes de IA e voz | Itnex | <img src="https://img.shields.io/badge/-estudando-f39a2b?style=flat-square&labelColor=130e13" alt="estudando" /> |
 | Backend em Python (FastAPI) | Itnex | <img src="https://img.shields.io/badge/-construindo-f39a2b?style=flat-square&labelColor=130e13" alt="construindo" /> |
 | Integração de APIs (Graph, Google, OAuth2) | automacao-fatec | <img src="https://img.shields.io/badge/-aplicando-f39a2b?style=flat-square&labelColor=130e13" alt="aplicando" /> |
 | TypeScript e React | Itnex | <img src="https://img.shields.io/badge/-aplicando-f39a2b?style=flat-square&labelColor=130e13" alt="aplicando" /> |
@@ -123,7 +130,7 @@ Projeto integrado do 1º semestre: sistema pra analistas de crédito que calcula
 <img src="https://img.shields.io/badge/ESP32-130e13?style=for-the-badge&logo=espressif&logoColor=f39a2b" alt="ESP32" />
 <img src="https://img.shields.io/badge/Zabbix-130e13?style=for-the-badge&logo=zabbix&logoColor=f39a2b" alt="Zabbix" /></p>
 <p><b>também já usei em projetos</b><br>
-Flask · Pandas · MySQL · SQLite · Discord.py · Google APIs · Playwright · Go · Shell Script · JavaScript · Arch Linux · Scrum e Jira</p>
+Flask · Pandas · MySQL · SQLite · Discord.py · Google APIs · Playwright · Go · Qt · Shell Script · JavaScript · Arch Linux · Scrum e Jira</p>
 </td>
 </tr>
 </table>
