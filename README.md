@@ -37,7 +37,6 @@
 📺 <b>Painel de gestão à vista</b>: painel de TV com as 8 etapas do fluxo do produto e tela de consulta com busca e filtros <sub>· React, Vite, Node.js, PostgreSQL</sub><br>
 📡 <b>IoT com ESP32-S3</b>: dispositivos que falam Bluetooth LE e mandam dados por MQTT pra um backend em Python <sub>· Python, FastAPI, MQTT, BLE</sub><br>
 🌡️ <b>Monitoramento de sensores BLE</b>: temperatura, umidade e bateria no painel web e no Zabbix <sub>· C++, MQTT, SQLite, Docker</sub><br>
-🏷️ <b>Etiquetas eletrônicas de gôndola</b>: gateway próprio pras etiquetas Minew, sem depender da nuvem do fabricante <sub>· ESP32-S3, MQTT, Python, FastAPI</sub><br>
 🤖 <b>Tayama da org</b>: assistente que audita os repositórios, mescla Dependabot com CI verde, cobra PR parado e posta um briefing diário <sub>· Python, GitHub Actions</sub><br>
 📈 <b>Painel de CI/CD ao vivo</b>: runs, fila, tempos e estado do runner num app local <sub>· Python, Qt</sub><br>
 🧠 <b>Cérebro do time</b>: projetos, decisões e fichas de tecnologia em Markdown, publicado por PR com varredura de segredos <sub>· Obsidian, Python</sub><br>
